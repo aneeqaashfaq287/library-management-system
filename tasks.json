@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Build Library Management System",
+    "type": "shell",
+    "command": "g++",
+    "args": ["-std=c++17", "-Wall", "-Wextra", "-Iinclude", "src/*.cpp", "-o", "LibraryManagementSystem.exe"],
+    "group": {"kind": "build", "isDefault": true},
+    "problemMatcher": ["$gcc"]
+  }]
+}
